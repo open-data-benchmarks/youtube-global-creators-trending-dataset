@@ -6,8 +6,8 @@
 [![License](https://img.shields.io/badge/License-Apache--2.0-f59e0b.svg)](#provenance--attribution)
 
 > **Ready-to-query columnar ZSTD Parquet dataset (926 records, 28 typed columns)** with zero ETL overhead in DuckDB, Polars, and Pandas.
-> Full interactive benchmarks, 138-platform / 1,142-capability live telemetry, and reproducible scripts: **[BestDataAPI Open Datasets](https://bestdataapi.com/datasets/?ref=g3-gh-ytglob-a)** · **[MIT Benchmark Harness](https://github.com/open-data-benchmarks/data-api-benchmark-harness)**.
-> Need **live real-time production API / MCP access** beyond static historical snapshots? Try **[EveryInfra Unified 138-Platform / 1,142-Capability Data API ($0.50/1k USD, $0/mo min)](https://everyinfra.com/en/pricing?ref=g3-gh-ytglob-a&utm_source=github&utm_medium=dataset&utm_campaign=g3)**.
+> Full interactive benchmarks, 156-platform / 1,142-capability live telemetry, and reproducible scripts: **[BestDataAPI Open Datasets](https://bestdataapi.com/datasets/?ref=g3-gh-ytglob-a)** · **[MIT Benchmark Harness](https://github.com/open-data-benchmarks/data-api-benchmark-harness)**.
+> Need **live real-time production API / MCP access** beyond static historical snapshots? Try **[EveryInfra Unified 156-platform / 1,142-Capability Data API ($0.56/1K USD, $0/mo min)](https://everyinfra.com/en/pricing?ref=g3-gh-ytglob-a&utm_source=github&utm_medium=dataset&utm_campaign=g3)**.
 
 ## 1-Line DuckDB Quickstart
 
@@ -38,9 +38,9 @@ print(df.head())
 
 ## Companion Research & Permanent DOIs
 
-1. *2026 Web & Social Data API Price & Reliability Index (138 Platforms / 1,142 Capabilities, Dec 2026 edition)* — CERN Zenodo DOI: [`10.5281/zenodo.25296259`](https://doi.org/10.5281/zenodo.25296259)
-2. *Self-Healing Tool Calls for Coding Agents (3.84M Calls, 72.2% Auto-Failover, 10,644 Live MCP Calls)* — CERN Zenodo DOI: [`10.5281/zenodo.25315581`](https://doi.org/10.5281/zenodo.25315581)
-3. *Cross-Platform Anti-Bot Latency & Availability Dynamics Across 123 Platforms* — CERN Zenodo DOI: [`10.5281/zenodo.25315587`](https://doi.org/10.5281/zenodo.25315587)
+1. *2026 Web & Social Data API Price & Reliability Index (156 platforms / 1,142 Capabilities, Dec 2026 edition)* — CERN Zenodo DOI: [`10.5281/zenodo.25296259`](https://doi.org/10.5281/zenodo.25296259)
+2. *Self-Healing Tool Calls for Coding Agents (3.84M Calls, automatic multi-source failover, 10,644 Live MCP Calls)* — CERN Zenodo DOI: [`10.5281/zenodo.25315581`](https://doi.org/10.5281/zenodo.25315581)
+3. *Cross-Platform Anti-Bot Latency & Availability Dynamics Across 156 platforms* — CERN Zenodo DOI: [`10.5281/zenodo.25315587`](https://doi.org/10.5281/zenodo.25315587)
 4. **Live Cost & MCP Benchmarks**: [API Pricing Index](https://apipricingindex.com/) · [MCPServerRank](https://mcpserverrank.com/) · [Hugging Face Mirror](https://huggingface.co/datasets/everyinfra/youtube-global-creators-trending-dataset)
 
 ## Provenance & Attribution
