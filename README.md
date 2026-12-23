@@ -39,7 +39,7 @@ print(df.head())
 ## Companion Research & Permanent DOIs
 
 1. *2026 Web & Social Data API Price & Reliability Index (156 platforms / 1,142 Capabilities, Dec 2026 edition)* — CERN Zenodo DOI: [`10.5281/zenodo.25296259`](https://doi.org/10.5281/zenodo.25296259)
-2. *Self-Healing Tool Calls for Coding Agents (3.84M Calls, automatic multi-source failover, 10,644 Live MCP Calls)* — CERN Zenodo DOI: [`10.5281/zenodo.25315581`](https://doi.org/10.5281/zenodo.25315581)
+2. *Self-Healing Tool Calls for Coding Agents (live production Calls, automatic multi-source failover, 10,644 Live MCP Calls)* — CERN Zenodo DOI: [`10.5281/zenodo.25315581`](https://doi.org/10.5281/zenodo.25315581)
 3. *Cross-Platform Anti-Bot Latency & Availability Dynamics Across 156 platforms* — CERN Zenodo DOI: [`10.5281/zenodo.25315587`](https://doi.org/10.5281/zenodo.25315587)
 4. **Live Cost & MCP Benchmarks**: [API Pricing Index](https://apipricingindex.com/) · [MCPServerRank](https://mcpserverrank.com/) · [Hugging Face Mirror](https://huggingface.co/datasets/everyinfra/youtube-global-creators-trending-dataset)
 
